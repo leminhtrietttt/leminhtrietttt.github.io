@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Scheduler</title>
+<style>
+  body {font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px;
+        color: #1f1f1f; line-height: 1.6;}
+  h1 {font-size: 28px; margin-bottom: 4px;} .sub {color: #6b6b6b; margin-top: 0;}
+  h2 {font-size: 18px; margin-top: 28px;} a {color: #2563eb;} footer {margin-top: 40px; color: #6b6b6b; font-size: 14px;}
+</style>
+</head>
+<body>
+<h1>Smart Scheduler</h1>
+<p class="sub">From a static class timetable to a living calendar, powered by agents.</p>
+
+<p>Smart Scheduler is a student prototype built for the individual assignment "Smart scheduling, powered by agents"
+(element61, Applied AI: Agentic AI, Master of AI in Business and Industry, KU Leuven, 2026–27). It is not a
+commercial product.</p>
+
+<h2>What the app does</h2>
+<ul>
+  <li>Reads a class timetable from an image or PDF and turns it into calendar events, after the user has checked them.</li>
+  <li>Writes the approved events to the user's Google Calendar through the Google Calendar API.</li>
+  <li>Handles change requests in plain language, such as "move soccer practice from Wednesday to Tuesday".</li>
+  <li>Detects conflicts before anything is written and offers free time slots. Nothing is changed without the user's approval.</li>
+</ul>
+
+<h2>Why it asks for access to Google Calendar</h2>
+<p>The app uses the scope <code>https://www.googleapis.com/auth/calendar</code> only to list, create, move and
+delete events in the calendar the user chooses in the app's settings. It runs on the user's own computer.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+
+<footer>Developer: Minh Triet Le, student at KU Leuven.</footer>
+</body>
+</html>
